@@ -48763,6 +48763,90 @@
        cx="1794.35"
        cy="5765.35"
        r="5.5033417" />
+    <circle
+       id="clkMP100"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="2390.10"
+       cy="5614.35"
+       r="5.5033417" />
+    <circle
+       id="clkMP200"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1833.60"
+       cy="4788.10"
+       r="5.5033417" />
+    <circle
+       id="clkMP201"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1220.85"
+       cy="4867.60"
+       r="5.5033417" />
+    <circle
+       id="clkMP202"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1267.60"
+       cy="4867.60"
+       r="5.5033417" />
+    <circle
+       id="clkMP203"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1290.85"
+       cy="4867.60"
+       r="5.5033417" />
+    <circle
+       id="clkMP204"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1150.60"
+       cy="4922.35"
+       r="5.5033417" />
+    <circle
+       id="clkMP205"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1220.60"
+       cy="4936.60"
+       r="5.5033417" />
+    <circle
+       id="clkMP206"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1267.60"
+       cy="4936.60"
+       r="5.5033417" />
+    <circle
+       id="clkMP207"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1290.35"
+       cy="4936.85"
+       r="5.5033417" />
+    <circle
+       id="clkMP208"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1333.60"
+       cy="4983.85"
+       r="5.5033417" />
+    <circle
+       id="clkMP209"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1415.60"
+       cy="4983.85"
+       r="5.5033417" />
+    <circle
+       id="clkMP210"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1360.10"
+       cy="4984.10"
+       r="5.5033417" />
+    <circle
+       id="clkMP211"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1389.35"
+       cy="4984.10"
+       r="5.5033417" />
+    <circle
+       id="clkMP212"
+       style="fill:none;stroke:#969696;stroke-opacity:1"
+       cx="1643.35"
+       cy="5106.85"
+       r="5.5033417" />
 </g>
   <g
      style="display:inline"
@@ -80775,6 +80859,1338 @@
        sodipodi:cy="5637.6000"
        sodipodi:cx="2343.8500"
        id="clkMD243"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2442.6033,5614.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5614.3500"
+       sodipodi:cx="2437.1000"
+       id="clkMD300"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.8533,5637.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5637.3500"
+       sodipodi:cx="2371.3500"
+       id="clkMD301"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2407.6033,5637.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5637.3500"
+       sodipodi:cx="2402.1000"
+       id="clkMD302"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.8533,5666.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5666.8500"
+       sodipodi:cx="2371.3500"
+       id="clkMD303"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2407.3533,5666.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5666.8500"
+       sodipodi:cx="2401.8500"
+       id="clkMD304"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.8533,5696.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5696.1000"
+       sodipodi:cx="2371.3500"
+       id="clkMD305"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.6033,5725.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5725.1000"
+       sodipodi:cx="2371.1000"
+       id="clkMD306"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2407.3533,5725.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5725.1000"
+       sodipodi:cx="2401.8500"
+       id="clkMD307"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.6033,5754.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5754.3500"
+       sodipodi:cx="2371.1000"
+       id="clkMD308"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2407.3533,5754.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5754.3500"
+       sodipodi:cx="2401.8500"
+       id="clkMD309"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.6033,5783.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5783.3500"
+       sodipodi:cx="2371.1000"
+       id="clkMD310"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2407.3533,5783.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5783.3500"
+       sodipodi:cx="2401.8500"
+       id="clkMD311"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2407.3533,5812.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5812.6000"
+       sodipodi:cx="2401.8500"
+       id="clkMD312"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.6033,5812.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5812.8500"
+       sodipodi:cx="2371.1000"
+       id="clkMD313"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2453.8533,5827.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5827.3500"
+       sodipodi:cx="2448.3500"
+       id="clkMD314"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.6033,5841.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5841.8500"
+       sodipodi:cx="2371.1000"
+       id="clkMD315"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2407.6033,5841.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5841.8500"
+       sodipodi:cx="2402.1000"
+       id="clkMD316"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2376.6033,5877.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5877.1000"
+       sodipodi:cx="2371.1000"
+       id="clkMD317"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 2407.3533,5877.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5877.3500"
+       sodipodi:cx="2401.8500"
+       id="clkMD318"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1342.6033,4776.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4776.3500"
+       sodipodi:cx="1337.1000"
+       id="clkMD400"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1319.1033,4805.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4805.3500"
+       sodipodi:cx="1313.6000"
+       id="clkMD401"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1319.3533,4820.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4820.6000"
+       sodipodi:cx="1313.8500"
+       id="clkMD402"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1202.6033,4867.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4867.3500"
+       sodipodi:cx="1197.1000"
+       id="clkMD403"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1249.1033,4867.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4867.3500"
+       sodipodi:cx="1243.6000"
+       id="clkMD404"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1365.8533,4913.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4913.8500"
+       sodipodi:cx="1360.3500"
+       id="clkMD405"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1202.3533,4937.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4937.1000"
+       sodipodi:cx="1196.8500"
+       id="clkMD406"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1249.1033,4937.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4937.1000"
+       sodipodi:cx="1243.6000"
+       id="clkMD407"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1829.8533,4963.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4963.1000"
+       sodipodi:cx="1824.3500"
+       id="clkMD408"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1859.1033,4963.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4963.3500"
+       sodipodi:cx="1853.6000"
+       id="clkMD409"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1888.3533,4963.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4963.3500"
+       sodipodi:cx="1882.8500"
+       id="clkMD410"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1800.8533,4963.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="4963.6000"
+       sodipodi:cx="1795.3500"
+       id="clkMD411"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.6033,5076.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5076.6000"
+       sodipodi:cx="1220.1000"
+       id="clkMD412"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1179.1033,5076.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5076.8500"
+       sodipodi:cx="1173.6000"
+       id="clkMD413"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1179.1033,5094.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5094.8500"
+       sodipodi:cx="1173.6000"
+       id="clkMD414"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.8533,5094.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5094.8500"
+       sodipodi:cx="1220.3500"
+       id="clkMD415"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.8533,5123.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5123.3500"
+       sodipodi:cx="1436.3500"
+       id="clkMD417"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1155.6033,5123.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5123.6000"
+       sodipodi:cx="1150.1000"
+       id="clkMD418"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.6033,5123.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5123.6000"
+       sodipodi:cx="1220.1000"
+       id="clkMD419"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1254.8533,5123.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5123.6000"
+       sodipodi:cx="1249.3500"
+       id="clkMD420"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1286.8533,5123.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5123.6000"
+       sodipodi:cx="1281.3500"
+       id="clkMD421"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1319.1033,5123.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5123.6000"
+       sodipodi:cx="1313.6000"
+       id="clkMD422"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.6033,5123.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5123.6000"
+       sodipodi:cx="1375.1000"
+       id="clkMD423"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1155.8533,5144.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5144.1000"
+       sodipodi:cx="1150.3500"
+       id="clkMD424"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.6033,5144.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5144.1000"
+       sodipodi:cx="1220.1000"
+       id="clkMD425"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1286.8533,5152.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5152.8500"
+       sodipodi:cx="1281.3500"
+       id="clkMD426"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1254.8533,5153.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5153.1000"
+       sodipodi:cx="1249.3500"
+       id="clkMD427"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1318.8533,5153.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5153.1000"
+       sodipodi:cx="1313.3500"
+       id="clkMD428"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.6033,5153.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5153.3500"
+       sodipodi:cx="1375.1000"
+       id="clkMD429"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.6033,5153.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5153.3500"
+       sodipodi:cx="1436.1000"
+       id="clkMD430"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1155.8533,5164.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5164.3500"
+       sodipodi:cx="1150.3500"
+       id="clkMD431"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.8533,5164.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5164.6000"
+       sodipodi:cx="1220.3500"
+       id="clkMD432"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1155.6033,5187.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5187.8500"
+       sodipodi:cx="1150.1000"
+       id="clkMD433"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.8533,5187.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5187.8500"
+       sodipodi:cx="1220.3500"
+       id="clkMD434"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1155.6033,5211.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5211.3500"
+       sodipodi:cx="1150.1000"
+       id="clkMD435"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.6033,5211.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5211.3500"
+       sodipodi:cx="1220.1000"
+       id="clkMD436"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1155.6033,5234.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5234.3500"
+       sodipodi:cx="1150.1000"
+       id="clkMD437"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.8533,5234.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5234.6000"
+       sodipodi:cx="1220.3500"
+       id="clkMD438"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.6033,5257.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5257.8500"
+       sodipodi:cx="1220.1000"
+       id="clkMD439"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1155.6033,5258.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5258.1000"
+       sodipodi:cx="1150.1000"
+       id="clkMD440"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1155.6033,5281.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5281.3500"
+       sodipodi:cx="1150.1000"
+       id="clkMD441"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1225.8533,5281.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5281.6000"
+       sodipodi:cx="1220.3500"
+       id="clkMD442"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.8533,5293.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5293.1000"
+       sodipodi:cx="1344.3500"
+       id="clkMD443"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1411.1033,5293.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5293.1000"
+       sodipodi:cx="1405.6000"
+       id="clkMD444"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5316.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5316.1000"
+       sodipodi:cx="1374.8500"
+       id="clkMD445"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.8533,5316.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5316.1000"
+       sodipodi:cx="1436.3500"
+       id="clkMD446"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1533.6033,5316.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5316.1000"
+       sodipodi:cx="1528.1000"
+       id="clkMD447"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1623.6033,5316.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5316.1000"
+       sodipodi:cx="1618.1000"
+       id="clkMD448"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1686.8533,5316.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5316.1000"
+       sodipodi:cx="1681.3500"
+       id="clkMD449"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.8533,5316.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5316.3500"
+       sodipodi:cx="1465.3500"
+       id="clkMD450"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1563.8533,5316.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5316.3500"
+       sodipodi:cx="1558.3500"
+       id="clkMD451"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.6033,5322.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5322.1000"
+       sodipodi:cx="1344.1000"
+       id="clkMD452"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1410.8533,5322.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5322.1000"
+       sodipodi:cx="1405.3500"
+       id="clkMD453"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.8533,5339.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5339.6000"
+       sodipodi:cx="1465.3500"
+       id="clkMD454"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1502.8533,5339.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5339.6000"
+       sodipodi:cx="1497.3500"
+       id="clkMD455"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1533.6033,5339.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5339.6000"
+       sodipodi:cx="1528.1000"
+       id="clkMD456"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1564.1033,5339.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5339.6000"
+       sodipodi:cx="1558.6000"
+       id="clkMD457"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1318.8533,5342.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5342.6000"
+       sodipodi:cx="1313.3500"
+       id="clkMD458"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5342.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5342.6000"
+       sodipodi:cx="1374.8500"
+       id="clkMD459"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.6033,5342.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5342.6000"
+       sodipodi:cx="1436.1000"
+       id="clkMD460"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1623.6033,5345.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5345.3500"
+       sodipodi:cx="1618.1000"
+       id="clkMD461"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1686.8533,5345.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5345.6000"
+       sodipodi:cx="1681.3500"
+       id="clkMD462"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.6033,5351.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5351.3500"
+       sodipodi:cx="1344.1000"
+       id="clkMD463"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1410.8533,5351.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5351.3500"
+       sodipodi:cx="1405.3500"
+       id="clkMD464"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1037.6033,5356.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5356.1000"
+       sodipodi:cx="1032.1000"
+       id="clkMD465"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.8533,5368.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5368.8500"
+       sodipodi:cx="1465.3500"
+       id="clkMD466"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1502.8533,5368.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5368.8500"
+       sodipodi:cx="1497.3500"
+       id="clkMD467"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1533.6033,5368.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5368.8500"
+       sodipodi:cx="1528.1000"
+       id="clkMD468"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1564.1033,5368.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5368.8500"
+       sodipodi:cx="1558.6000"
+       id="clkMD469"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5374.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5374.6000"
+       sodipodi:cx="1374.8500"
+       id="clkMD470"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.6033,5374.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5374.6000"
+       sodipodi:cx="1436.1000"
+       id="clkMD471"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1623.8533,5374.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5374.6000"
+       sodipodi:cx="1618.3500"
+       id="clkMD472"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1318.8533,5374.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5374.8500"
+       sodipodi:cx="1313.3500"
+       id="clkMD473"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1686.6033,5374.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5374.8500"
+       sodipodi:cx="1681.1000"
+       id="clkMD474"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.6033,5380.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5380.6000"
+       sodipodi:cx="1344.1000"
+       id="clkMD475"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1411.1033,5380.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5380.6000"
+       sodipodi:cx="1405.6000"
+       id="clkMD476"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.8533,5398.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5398.1000"
+       sodipodi:cx="1465.3500"
+       id="clkMD477"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1502.8533,5398.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5398.1000"
+       sodipodi:cx="1497.3500"
+       id="clkMD478"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1533.3533,5398.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5398.1000"
+       sodipodi:cx="1527.8500"
+       id="clkMD479"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1564.1033,5398.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5398.1000"
+       sodipodi:cx="1558.6000"
+       id="clkMD480"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1318.8533,5403.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5403.8500"
+       sodipodi:cx="1313.3500"
+       id="clkMD481"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.6033,5403.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5403.8500"
+       sodipodi:cx="1436.1000"
+       id="clkMD482"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1623.8533,5404.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5404.1000"
+       sodipodi:cx="1618.3500"
+       id="clkMD483"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1686.6033,5404.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5404.1000"
+       sodipodi:cx="1681.1000"
+       id="clkMD484"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.6033,5409.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5409.6000"
+       sodipodi:cx="1344.1000"
+       id="clkMD485"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1410.8533,5409.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5409.6000"
+       sodipodi:cx="1405.3500"
+       id="clkMD486"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.8533,5427.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5427.1000"
+       sodipodi:cx="1465.3500"
+       id="clkMD487"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1533.3533,5427.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5427.1000"
+       sodipodi:cx="1527.8500"
+       id="clkMD488"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1502.6033,5427.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5427.3500"
+       sodipodi:cx="1497.1000"
+       id="clkMD489"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1564.1033,5427.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5427.3500"
+       sodipodi:cx="1558.6000"
+       id="clkMD490"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5432.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5432.8500"
+       sodipodi:cx="1374.8500"
+       id="clkMD491"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1319.1033,5433.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5433.1000"
+       sodipodi:cx="1313.6000"
+       id="clkMD492"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.6033,5433.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5433.1000"
+       sodipodi:cx="1436.1000"
+       id="clkMD493"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1686.3533,5433.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5433.1000"
+       sodipodi:cx="1680.8500"
+       id="clkMD494"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1623.8533,5433.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5433.3500"
+       sodipodi:cx="1618.3500"
+       id="clkMD495"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.6033,5438.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5438.8500"
+       sodipodi:cx="1344.1000"
+       id="clkMD496"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1411.1033,5439.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5439.1000"
+       sodipodi:cx="1405.6000"
+       id="clkMD497"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.8533,5456.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5456.3500"
+       sodipodi:cx="1465.3500"
+       id="clkMD498"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1502.8533,5456.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5456.3500"
+       sodipodi:cx="1497.3500"
+       id="clkMD499"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1533.6033,5456.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5456.3500"
+       sodipodi:cx="1528.1000"
+       id="clkMD500"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1564.1033,5456.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5456.6000"
+       sodipodi:cx="1558.6000"
+       id="clkMD501"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1318.8533,5462.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5462.3500"
+       sodipodi:cx="1313.3500"
+       id="clkMD502"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5462.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5462.3500"
+       sodipodi:cx="1374.8500"
+       id="clkMD503"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.6033,5462.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5462.3500"
+       sodipodi:cx="1436.1000"
+       id="clkMD504"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1623.8533,5462.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5462.3500"
+       sodipodi:cx="1618.3500"
+       id="clkMD505"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1686.6033,5462.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5462.3500"
+       sodipodi:cx="1681.1000"
+       id="clkMD506"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.6033,5468.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5468.1000"
+       sodipodi:cx="1344.1000"
+       id="clkMD507"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1410.8533,5468.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5468.1000"
+       sodipodi:cx="1405.3500"
+       id="clkMD508"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.8533,5485.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5485.6000"
+       sodipodi:cx="1465.3500"
+       id="clkMD509"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1502.8533,5485.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5485.6000"
+       sodipodi:cx="1497.3500"
+       id="clkMD510"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1533.3533,5485.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5485.8500"
+       sodipodi:cx="1527.8500"
+       id="clkMD511"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1318.8533,5491.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5491.3500"
+       sodipodi:cx="1313.3500"
+       id="clkMD512"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5491.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5491.3500"
+       sodipodi:cx="1374.8500"
+       id="clkMD513"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.6033,5491.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5491.3500"
+       sodipodi:cx="1436.1000"
+       id="clkMD514"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.6033,5497.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5497.3500"
+       sodipodi:cx="1344.1000"
+       id="clkMD515"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1410.8533,5497.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5497.3500"
+       sodipodi:cx="1405.3500"
+       id="clkMD516"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.6033,5511.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5511.8500"
+       sodipodi:cx="1465.1000"
+       id="clkMD517"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1502.8533,5512.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5512.3500"
+       sodipodi:cx="1497.3500"
+       id="clkMD518"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1319.1033,5517.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5517.6000"
+       sodipodi:cx="1313.6000"
+       id="clkMD519"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5517.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5517.6000"
+       sodipodi:cx="1374.8500"
+       id="clkMD520"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.3533,5517.6000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5517.6000"
+       sodipodi:cx="1435.8500"
+       id="clkMD521"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1533.3533,5535.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5535.3500"
+       sodipodi:cx="1527.8500"
+       id="clkMD522"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1349.6033,5538.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5538.1000"
+       sodipodi:cx="1344.1000"
+       id="clkMD523"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1410.8533,5538.1000 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5538.1000"
+       sodipodi:cx="1405.3500"
+       id="clkMD524"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1319.1033,5541.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5541.3500"
+       sodipodi:cx="1313.6000"
+       id="clkMD525"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5541.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5541.3500"
+       sodipodi:cx="1374.8500"
+       id="clkMD526"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1441.6033,5541.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5541.3500"
+       sodipodi:cx="1436.1000"
+       id="clkMD527"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1470.8533,5541.3500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5541.3500"
+       sodipodi:cx="1465.3500"
+       id="clkMD528"
+       style="fill:none;stroke:#ffffff;stroke-opacity:1"
+       sodipodi:type="arc" />
+    <path
+       d="m 1380.3533,5403.8500 a 5.5033417,5.5033417 0 1 1 -11.0067,0 5.5033417,5.5033417 0 1 1 11.0067,0 z"
+       sodipodi:ry="5.5033417"
+       sodipodi:rx="5.5033417"
+       sodipodi:cy="5403.8500"
+       sodipodi:cx="1374.8500"
+       id="clkMD529"
        style="fill:none;stroke:#ffffff;stroke-opacity:1"
        sodipodi:type="arc" />
 </g>
